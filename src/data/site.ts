@@ -1,12 +1,13 @@
+
 export const site = {
-  name: 'نگارین',
-  fullName: 'آژانس تبلیغات و بازاریابی آنلاین نگارین',
+  name: 'Smart Market',
+  fullName: 'فروشگاه اینترنتی اسمارت مارکت',
   description:
-    'آژانس تبلیغات و بازاریابی آنلاین نگارین؛ کمپین‌های خلاقانه، تبلیغات هدفمند و رشد واقعی کسب‌وکار شما.',
-  phone: '۰۲۱-۱۲۳۴۵۶۷۸',
-  email: 'hello@negareen.example',
-  address: 'تهران، خیابان انقلاب، ساختمان نگارین، طبقه ۴',
-  workingHours: 'شنبه تا پنجشنبه، ۹ صبح تا ۶ عصر',
+    'فروشگاه اینترنتی Smart Market؛ خرید موبایل، لباس، لوازم خانه و محصولات دیجیتال در افغانستان.',
+  phone: '+93',
+  email: 'support@smartmarket.af',
+  address: 'افغانستان',
+  workingHours: 'شنبه تا پنجشنبه، ۸ صبح تا ۶ عصر',
 }
 
 export const contactForm = {
@@ -16,15 +17,16 @@ export const contactForm = {
 
 export const navLinks = [
   { to: '/', label: 'خانه' },
-  { to: '/services', label: 'خدمات تبلیغات' },
+  { to: '/services', label: 'محصولات' },
   { to: '/articles', label: 'مقالات' },
-  { to: '/advertise', label: 'رزرو تبلیغ' },
+  { to: '/advertise', label: 'فروشندگان' },
   { to: '/contact', label: 'تماس با ما' },
 ]
 
 export const stats = [
-  { value: '۲۵۰+', label: 'کمپین موفق' },
-  { value: '۱۸۰+', label: 'مشتری فعال' },
-  { value: '۳.۵ برابر', label: 'میانگین رشد فروش' },
-  { value: '۹۷٪', label: 'رضایت مشتریان' },
+  { value: '۱۰۰+', label: 'محصولات' },
+  { value: '۲۴/۷', label: 'ثبت سفارش' },
+  { value: '۳۴', label: 'ولایت افغانستان' },
+  { value: 'AFN', label: 'واحد پول افغانی' },
 ]
+
